@@ -1,0 +1,333 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Liberation War Archive</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header>
+        <h1>Liberation War Archive</h1>
+
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="document.html">Documents</a>
+            <a href="interview.html">Interviews</a>
+            <a href="gallery.html">Gallery</a>
+            <a href="contact.html">Contact</a>
+        </nav>
+    </header>
+
+    <!-- ================= HOME ================= -->
+
+    <section id="home" class="hero">
+
+        <h2>Preserving the History of Bangladesh's Liberation War</h2>
+
+        <p>
+            The Liberation War Archive is dedicated to preserving
+            the history, memories, and valuable records of the
+            Bangladesh Liberation War of 1971.
+            Our mission is to provide easy access to historical
+            documents, interviews, and photographs for students,
+            researchers, and future generations.
+        </p>
+
+    </section>
+
+
+    <section class="featured">
+
+        <h2>Featured Collections</h2>
+
+        <div class="cards">
+
+            <div class="card">
+                <h3>Historical Documents</h3>
+
+                <p>
+                    Explore treaties, declarations,
+                    government correspondence,
+                    letters, and official records from 1971.
+                </p>
+
+                <a href="document.html">View Documents</a>
+
+            </div>
+
+
+            <div class="card">
+                <h3>Recorded Interviews</h3>
+
+                <p>
+                    Watch and listen to testimonies
+                    of freedom fighters, civilians,
+                    and witnesses.
+                </p>
+
+                <a href="interview.html">View Interviews</a>
+
+            </div>
+
+
+            <div class="card">
+
+                <h3>Historic Photographs</h3>
+
+                <p>
+                    Browse important photographs
+                    capturing key moments
+                    during the Liberation War.
+                </p>
+
+                <a href="gallery.html">View Gallery</a>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- ================= DOCUMENTS ================= -->
+
+    <section id="documents">
+
+        <h2>Historical Documents</h2>
+
+        <div class="filter">
+
+            <select id="typeFilter">
+                <option value="All">All Types</option>
+                <option value="Treaty">Treaty</option>
+                <option value="Declaration">Declaration</option>
+                <option value="Letter">Letter</option>
+            </select>
+
+            <select id="dateFilter">
+                <option value="All">All Dates</option>
+                <option value="1971">1971</option>
+                <option value="1972">1972</option>
+            </select>
+
+        </div>
+
+        <div id="documentList"></div>
+
+    </section>
+
+
+    <!-- ================= INTERVIEWS ================= -->
+
+    <section id="interviews">
+
+        <h2>Recorded Interviews</h2>
+
+        <div class="interview">
+
+            <h3>Freedom Fighter - Abdul Karim</h3>
+
+            <p><strong>Biography:</strong></p>
+
+            <p>
+                Abdul Karim fought in Sector 2
+                during the Liberation War
+                and participated in several operations.
+            </p>
+
+            <p><strong>Summary:</strong></p>
+
+            <p>
+                He shares his experiences of training,
+                combat, and the struggle for independence.
+            </p>
+
+            <iframe width="860" height="484" src="https://www.youtube.com/embed/IXME4SykMCo"
+                title="A Memoir Of An Indian Army War Veteran | Bangladesh Liberation War 1971" frameborder="0"
+                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+        </div>
+
+        <hr>
+
+        <div class="interview">
+
+            <h3>Witness - Rahima Begum</h3>
+
+            <p><strong>Biography:</strong></p>
+
+            <p>
+                Rahima Begum was a civilian
+                who witnessed several historical events
+                during 1971.
+            </p>
+
+            <p><strong>Summary:</strong></p>
+
+            <p>
+                She explains how ordinary people
+                supported the freedom fighters
+                and survived during the war.
+            </p>
+
+            <audio controls>
+
+                <source src="audio/interview.mp3" type="audio/mp3">
+
+            </audio>
+
+        </div>
+
+    </section>
+
+
+    <!-- ================= PHOTO GALLERY ================= -->
+
+    <section id="gallery">
+
+        <h2>Photograph Gallery</h2>
+
+        <p class="section-text">
+            Explore a curated collection of photographs capturing
+            important moments, places, and people of the Liberation War.
+        </p>
+
+        <div class="gallery-filter">
+
+            <button onclick="filterGallery('all')">All</button>
+            <button onclick="filterGallery('events')">Events</button>
+            <button onclick="filterGallery('places')">Places</button>
+            <button onclick="filterGallery('people')">People</button>
+
+        </div>
+
+
+        <div class="gallery">
+
+            <div class="photo events">
+                <img src="./images/pic1.jpg" onclick="zoomImage(this)">
+                <a href="./images/pic1.jpg" download>Download</a>
+            </div>
+
+            <div class="photo people">
+                <img src="./images/pic2.jpg" onclick="zoomImage(this)">
+                <a href="./images/pic2.jpg" download>Download</a>
+            </div>
+
+            <div class="photo places">
+                <img src="./images/pic3.jpg" onclick="zoomImage(this)">
+                <a href="./images/pic3.jpg" download>Download</a>
+            </div>
+
+            <div class="photo events">
+                <img src="./images/pic4.jpg" onclick="zoomImage(this)">
+                <a href="./images/pic4.jpg" download>Download</a>
+            </div>
+
+            <div class="photo people">
+                <img src="./images/pic6.jpg" onclick="zoomImage(this)">
+                <a href="./images/pic6.jpg" download>Download</a>
+            </div>
+
+            <div class="photo places">
+                <img src="./images/pic7.jpg" onclick="zoomImage(this)">
+                <a href="./images/pic7.jpg" download>Download</a>
+            </div>
+
+            <div class="photo events">
+                <img src="./images/pic1.jpg" onclick="zoomImage(this)">
+                <a href="./images/pic1.jpg" download>Download</a>
+            </div>
+
+            <div class="photo people">
+                <img src="./images/pic2.jpg" onclick="zoomImage(this)">
+                <a href="./images/pic2.jpg" download>Download</a>
+            </div>
+
+
+        </div>
+
+    </section>
+
+    <!-- Zoom Modal -->
+
+    <div id="imageModal" class="modal">
+
+        <span onclick="closeModal()">&times;</span>
+
+        <img id="modalImage">
+
+    </div>
+
+
+    <!-- ================= CONTACT ================= -->
+
+    <section id="contact">
+
+        <h2>Contact the Archive</h2>
+
+        <p>
+            Have a historical document or photograph?
+            Want to ask a question or provide feedback?
+            Use the form below.
+        </p>
+
+        <form id="contactForm">
+
+            <input type="text" placeholder="Full Name" required>
+
+            <input type="email" placeholder="Email Address" required>
+
+            <input type="text" placeholder="Subject" required>
+
+            <textarea placeholder="Write your message..." rows="6" required></textarea>
+
+            <label>Upload Documents / Photographs</label>
+
+            <input type="file" accept=".jpg,.png,.jpeg,.pdf,.doc,.docx">
+
+            <button type="submit">
+
+                Send Message
+
+            </button>
+
+        </form>
+
+
+        <div class="contact-info">
+
+            <h3>Archive Administration</h3>
+
+            <p><strong>Email:</strong> archive1971@gmail.com</p>
+
+            <p><strong>Phone:</strong> +880 1712345678</p>
+
+            <p><strong>Address:</strong>
+                Liberation War Archive,
+                Dhaka,
+                Bangladesh
+            </p>
+
+        </div>
+
+    </section>
+
+
+    <footer>
+
+        <p>
+            © 2026 Liberation War Archive
+        </p>
+
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>

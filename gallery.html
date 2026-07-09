@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gallery</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header>
+        <h1>Liberation War Archive</h1>
+
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="document.html">Documents</a>
+            <a href="interview.html">Interviews</a>
+            <a href="gallery.html">Gallery</a>
+            <a href="contact.html">Contact</a>
+        </nav>
+    </header>
+
+
+
+    <!-- ================= PHOTO GALLERY ================= -->
+
+    <section id="gallery">
+
+        <h2>Photograph Gallery</h2>
+
+        <p class="section-text">
+            Explore a curated collection of photographs capturing
+            important moments, places, and people of the Liberation War.
+        </p>
+
+        <div class="gallery-filter">
+
+            <button onclick="filterGallery('all')">All</button>
+            <button onclick="filterGallery('events')">Events</button>
+            <button onclick="filterGallery('places')">Places</button>
+            <button onclick="filterGallery('people')">People</button>
+
+        </div>
+
+
+        <div class="gallery">
+
+            <div class="photo events">
+                <img src="./images/pic1.jpg" onclick="zoomImage(this)">
+                <a href="./images/pic1.jpg" download>Download</a>
+            </div>
+
+            <div class="photo people">
+                <img src="./images/pic2.jpg" onclick="zoomImage(this)">
+                <a href="./images/pic2.jpg" download>Download</a>
+            </div>
+
+            <div class="photo places">
+                <img src="./images/pic3.jpg" onclick="zoomImage(this)">
+                <a href="./images/pic3.jpg" download>Download</a>
+            </div>
+
+            <div class="photo events">
+                <img src="./images/pic4.jpg" onclick="zoomImage(this)">
+                <a href="./images/pic4.jpg" download>Download</a>
+            </div>
+
+            <div class="photo people">
+                <img src="./images/pic6.jpg" onclick="zoomImage(this)">
+                <a href="./images/pic6.jpg" download>Download</a>
+            </div>
+
+            <div class="photo places">
+                <img src="./images/pic7.jpg" onclick="zoomImage(this)">
+                <a href="./images/pic7.jpg" download>Download</a>
+            </div>
+
+            <div class="photo events">
+                <img src="./images/pic1.jpg" onclick="zoomImage(this)">
+                <a href="./images/pic1.jpg" download>Download</a>
+            </div>
+
+            <div class="photo people">
+                <img src="./images/pic2.jpg" onclick="zoomImage(this)">
+                <a href="./images/pic2.jpg" download>Download</a>
+            </div>
+
+
+        </div>
+
+    </section>
+    <!-- Zoom Modal -->
+
+    <div id="imageModal" class="modal">
+
+        <span onclick="closeModal()">&times;</span>
+
+        <img id="modalImage">
+
+    </div>
+
+
+    <footer>
+
+        <p>
+            © 2026 Liberation War Archive
+        </p>
+
+    </footer>
+
+
+
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
